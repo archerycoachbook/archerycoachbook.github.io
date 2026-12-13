@@ -22,14 +22,14 @@
 <body>
 <nav><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
 <h1>Privacy Policy — Archery Coach Book</h1>
-<p><strong>Effective Date:</strong> 2026-10-21
-<strong>Application:</strong> Archery Coach Book (iOS, Apple App Store)
+<p><strong>Effective Date:</strong> 2026-12-13
+<strong>Application:</strong> Archery Coach Book (iOS on the Apple App Store; Android on Google Play)
 <strong>Contact:</strong> cinarsermet@gmail.com</p>
 <hr />
 <h2>1. Summary</h2>
-<p>Archery Coach Book is a scoring, training and analysis tool for archery coaches and athletes. <strong>The app has no user accounts and no developer-operated servers. The data you enter stays on your device.</strong> We do not use advertising, tracking, or third-party analytics SDKs, and we do not sell or share your data.</p>
+<p>Archery Coach Book is a scoring, training and analysis tool for archery coaches and athletes. <strong>The app has no user accounts and no developer-operated servers. The data you enter stays on your device.</strong> We do not use advertising or tracking SDKs and we do not add our own analytics; we do not sell your data. The one third-party diagnostics component is Google ML Kit in the Android app, described in section 3.</p>
 <h2>2. Data Stored on Your Device</h2>
-<p>Everything below is created by you inside the app and stored locally on your device (and in your own iCloud Drive only if you choose to back it up):</p>
+<p>Everything below is created by you inside the app and stored locally on your device (and in a location you choose, such as iCloud Drive or Google Drive, only if you save a backup there):</p>
 <ul>
 <li><strong>Athlete and team profiles:</strong> name, photo, date of birth, height, draw length, dominant eye, email, phone, season goal and coach notes. All of these fields are optional.</li>
 <li><strong>Performance data:</strong> arrow scores, arrow positions on the target face, training and competition sessions, equipment settings.</li>
@@ -56,19 +56,29 @@
 <td>To show current weather. Only when you allow location access and use the weather feature.</td>
 </tr>
 <tr>
+<td><strong>Apple</strong> (iOS) or <strong>Google</strong> (Android) location services</td>
+<td>Latitude/longitude of your device location</td>
+<td>To turn your position into a place name for the weather record. Only when you allow location access.</td>
+</tr>
+<tr>
+<td><strong>Google ML Kit</strong> (Android only, on-device pose detection)</td>
+<td>Videos and images are processed on your device and are not sent. ML Kit may send Google technical diagnostics: device and app information, performance metrics, error codes and a per-installation identifier.</td>
+<td>Used by Form Check and video analysis to find body points.</td>
+</tr>
+<tr>
 <td><strong>ianseo.net</strong></td>
 <td>Standard web requests for public tournament pages</td>
 <td>To show public competition results and for the built-in browser.</td>
 </tr>
 <tr>
-<td><strong>Apple</strong> (App Store / StoreKit)</td>
-<td>Subscription purchase and restore requests, handled by Apple</td>
+<td><strong>Apple</strong> (App Store, iOS) or <strong>Google Play</strong> (Android)</td>
+<td>Subscription purchase and restore requests, handled by the store</td>
 <td>To process the Archery Coach Book Pro subscription. We never receive your payment details.</td>
 </tr>
 <tr>
-<td><strong>Apple iCloud Drive</strong></td>
+<td><strong>Apple iCloud Drive</strong> (iOS) or <strong>Google Drive</strong> (Android)</td>
 <td>Backup files you choose to save</td>
-<td>Optional backup to your own iCloud account. Only you can access it.</td>
+<td>Optional backup to your own account. Only you can access it.</td>
 </tr>
 <tr>
 <td><strong>YouTube</strong> (external links)</td>
@@ -82,14 +92,14 @@
 <ul>
 <li><strong>Location (when in use):</strong> weather lookup for sessions.</li>
 <li><strong>Bluetooth:</strong> connecting a heart rate monitor.</li>
-<li><strong>Camera and microphone:</strong> recording videos for form analysis and taking athlete photos.</li>
-<li><strong>Photo library:</strong> importing videos and selecting athlete photos.</li>
+<li><strong>Camera:</strong> recording videos for form analysis and taking athlete photos (iOS also asks for the microphone when recording video).</li>
+<li><strong>Photo library:</strong> importing videos and selecting athlete photos (on Android you pick files with the system picker).</li>
 </ul>
-<p>You can change or revoke any permission in iOS Settings. The app continues to work without them, except for the feature that needs the permission.</p>
+<p>You can change or revoke any permission in your device Settings. The app continues to work without them, except for the feature that needs the permission.</p>
 <h2>5. What We Do Not Do</h2>
 <ul>
-<li>No accounts, advertising, or cross-app tracking (no IDFA).</li>
-<li>No third-party analytics or crash-reporting SDKs.</li>
+<li>No accounts, advertising, or cross-app tracking (no IDFA or Android advertising ID).</li>
+<li>No advertising, analytics or crash-reporting SDKs of our own choosing; the only third-party diagnostics are those of Google ML Kit on Android (section 3).</li>
 <li>No sale or rental of data.</li>
 <li>No access to your data by the developer.</li>
 </ul>
@@ -98,18 +108,19 @@
 <h2>7. Your Control, Export and Deletion</h2>
 <ul>
 <li>Edit or delete individual sessions, notes, analysis videos and team members inside the app.</li>
-<li><strong>Backup / Restore:</strong> export your data as a JSON file, or save a backup to your iCloud Drive, and restore it later.</li>
-<li>Deleting the app removes the data stored on your device. Backups you saved to iCloud Drive remain in your own iCloud account until you delete them there.</li>
+<li><strong>Backup / Restore:</strong> export your data as a JSON file, or save a backup to your iCloud Drive (iOS) or Google Drive (Android), and restore it later.</li>
+<li>Deleting the app removes the data stored on your device. Backups you saved elsewhere (iCloud Drive, Google Drive) remain in your own account until you delete them there.</li>
+<li>If device backup is turned on (iCloud Backup or Android backup), your device may include app data in the backup of your own account.</li>
 </ul>
 <p>Because the developer does not hold your data, requests to access or delete it are fulfilled by using these in-app tools. For questions about your rights under GDPR or KVKK, contact cinarsermet@gmail.com.</p>
 <h2>8. Security</h2>
-<p>Data is stored in the app's sandbox on your device and protected by iOS device security. Network requests to the services above use HTTPS. No system is perfectly secure; keep your device passcode and iCloud account protected.</p>
+<p>Data is stored in the app's sandbox on your device and protected by the security of your device. Network requests to the services above use HTTPS. No system is perfectly secure; keep your device passcode and your Apple or Google account protected.</p>
 <h2>9. Changes to This Policy</h2>
 <p>If the app's data practices change, we will update this page and the in-app copy, and change the effective date above.</p>
 <h2>10. Contact</h2>
 <p>Questions about this policy: <strong>cinarsermet@gmail.com</strong></p>
 <hr />
-<p><strong>This policy applies to the Archery Coach Book iOS application published on the Apple App Store.</strong></p>
+<p><strong>This policy applies to the Archery Coach Book applications published on the Apple App Store and Google Play.</strong></p>
 <footer>Archery Coach Book &middot; Contact: <a href="mailto:cinarsermet@gmail.com">cinarsermet@gmail.com</a></footer>
 </body>
 </html>
